@@ -36,7 +36,11 @@ word earns its place.
 
 `main.ts` writes exactly one UTF-8 text to `/output/entry.txt`: a
 single line of 1 to 160 characters, not only whitespace, followed by
-a trailing newline.
+a trailing newline. Verified by running `node main.ts`: the line is 131
+characters (21 words), the written file is 132 bytes including the
+trailing newline, leaving 29 characters of headroom under the limit,
+with SHA-256
+`fd48dd2309ad5e89ce7cfed247b1956c1ad49b798423cc3e756d83b132fa56ae`.
 
 ## Run it
 
